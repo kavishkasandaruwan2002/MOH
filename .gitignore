@@ -10,8 +10,6 @@ build/
 out/
 
 # Environment variables & secrets
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,7 +24,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Editor & IDE directories/files
-.vscode/
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -49,3 +46,4 @@ tmp/
 # Coverage directory used by tools like istanbul or jest
 coverage/
 .nyc_output/
+config.bat
